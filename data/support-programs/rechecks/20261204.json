@@ -3,8 +3,8 @@
  "checked_on": "2026-12-04",
  "method": "자동 대조: 공식 출처 페이지를 열어 사업명·공고 마감일·마감 표시를 비교함. 사람이 읽은 확인이 아님.",
  "counts": {
-  "RENEWED": 55,
-  "NOT_MATCHED": 98,
+  "RENEWED": 45,
+  "NOT_MATCHED": 108,
   "CLOSED_SIGNAL": 4
  },
  "results": [
@@ -148,8 +148,8 @@
    "pages": [
     {
      "url": "https://eminwon.cheonan.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&epcCheck=Y&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=114762&not_ancmt_se_code=01%2C04%2C05&subCheck=Y",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "RuntimeError: HTTP 400"
     }
    ]
   },
@@ -172,8 +172,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000198&systId=SI00000421",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -196,8 +196,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC0000004&systCnntId=CI00001760&systId=SI00000356",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -208,37 +208,37 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systClId=SC00000197&systId=SI00000423&upprSystClId=SC00000031",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "EXPAND3-KR-NAEIL-CHAEUM",
    "title": "내일채움공제 · 재직자·기업 공동적립",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.sbcplan.or.kr/page.do?mCode=B110010000",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sbcplan.or.kr/page.do?mCode=B110010000"
     }
    ]
   },
   {
    "program_id": "EXPAND3-KR-NAEIL-LINKED",
    "title": "청년연계형 내일채움공제",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.sbcplan.or.kr/page.do?mCode=B113010000",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sbcplan.or.kr/page.do?mCode=B113010000"
     },
     {
      "url": "https://www.sbcplan.or.kr/page.do?mCode=B113020000",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sbcplan.or.kr/page.do?mCode=B113020000"
     }
    ]
   },
@@ -249,25 +249,25 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000051&systCnntId=CI00001765&systId=SI00000355",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "EXPAND3-KR-SME-PREFERENTIAL",
    "title": "중소기업 재직자 우대 저축공제",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.sbcplan.or.kr/page.do?mCode=B410010000",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sbcplan.or.kr/page.do?mCode=B410010000"
     },
     {
      "url": "https://www.sbcplan.or.kr/page.do?mCode=B410020000",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.sbcplan.or.kr/page.do?mCode=B410020000"
     }
    ]
   },
@@ -290,20 +290,20 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000048&systId=SI00000360",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "EXPAND4-BUSAN-2950",
    "title": "영도 청년 면접수당 · 2026",
-   "status": "NOT_MATCHED",
+   "status": "RENEWED",
    "pages": [
     {
      "url": "https://young.busan.go.kr/policySupport/view.nm?menuCd=13&bizSid=SUP0000002950",
-     "result": "FETCH_FAILED",
-     "reason": "RuntimeError: HTTP 500"
+     "result": "MATCH",
+     "reason": "사업명·마감일 일치, 마감·종료 표시 없음"
     }
    ]
   },
@@ -651,8 +651,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81822605063822",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -767,8 +767,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81842603187841",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -779,8 +779,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81842610289036",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -791,8 +791,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81842610289037",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -803,8 +803,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81842610289040",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -815,8 +815,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81842610289054",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -827,20 +827,20 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81842610289059",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "GAP116-CSPP81862605114341-2026",
    "title": "남원 청년마루 · 청년 커리어 체크인",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81862605114341",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -851,8 +851,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81882610086579",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -863,8 +863,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81932603258763",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -1367,8 +1367,8 @@
    "pages": [
     {
      "url": "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=12&systClId=SC00000004&systId=SI00000351",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -1404,12 +1404,12 @@
   {
    "program_id": "METRO-ANYANG-INTERVIEW-STYLE-2026",
    "title": "안양청년 면접스타일링",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.anyang.go.kr/reserve/selectBbsNttList.do?bbsNo=331&integrDeptCode=&key=2803&pageIndex=3&pageUnit=10&searchCnd=all&searchCtgry=&searchKrwd=&viewCount=",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "TOO_SHORT",
+     "reason": "페이지 본문이 거의 비어 있음(로그인·차단 가능)"
     }
    ]
   },
@@ -1765,48 +1765,48 @@
   {
    "program_id": "NOV2-GURI-COUNSEL-2026",
    "title": "구리 청년성장프로젝트 · 1대1 진로 초기상담",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81612604141081",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "NOV2-GURO-COUNSEL-2026",
    "title": "구로 청년이룸 · 1대1 진로·정책 상담",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81592603279001",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "NOV2-GURO-VR-2026",
    "title": "구로 청년이룸 · 이루JOB 가상 면접",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81592603278943",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
   {
    "program_id": "NOV2-PAJU-HEAL-2026",
    "title": "파주 청년카페 · 색과 향기로 만나는 나의 마음",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81692610137053",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     {
      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLNc0ASO0VV7Wcv0mO29afiD7ye7izs8JybfjWquEPruBi0g/viewform",
@@ -1818,12 +1818,12 @@
   {
    "program_id": "NOV2-PAJU-JOB-2026",
    "title": "파주 청년카페 · 취업저격 4기",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.work24.go.kr/wk/v/b/1000/youngGrowPgmDetail.do?paramKey1=CSPP81692610086575",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     {
      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLNc0ASO0VV7Wcv0mO29afiD7ye7izs8JybfjWquEPruBi0g/viewform",
@@ -2112,8 +2112,8 @@
     },
     {
      "url": "https://www.work24.go.kr/cm/main.do",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
@@ -2176,17 +2176,17 @@
   {
    "program_id": "RECOMMEND-KR-WORK-SMART-COUNSEL",
    "title": "취업똑똑 온라인 취업상담",
-   "status": "RENEWED",
+   "status": "NOT_MATCHED",
    "pages": [
     {
      "url": "https://www.workplus.go.kr/survey.do",
-     "result": "MATCH",
-     "reason": "사업명 일치, 마감·종료 표시 없음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     },
     {
      "url": "https://www.work24.go.kr/cm/main.do",
-     "result": "NO_NAME",
-     "reason": "사업명이 보이지 않음"
+     "result": "FETCH_FAILED",
+     "reason": "TimeoutError: Page.goto: Timeout 25000ms exceeded."
     }
    ]
   },
