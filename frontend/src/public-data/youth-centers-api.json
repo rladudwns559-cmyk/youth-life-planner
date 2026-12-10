@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "fetched_on": "2026-11-16",
+ "fetched_on": "2026-12-10",
  "source": {
   "title": "온통청년 청년센터 정보 Open API",
   "institution": "한국고용정보원",
   "attribution": "출처: 온통청년(한국고용정보원)",
   "url": "https://www.youthcenter.go.kr/youthApply/ythCenter/ythCenterMain"
  },
- "total": 236,
+ "total": 234,
  "centers": [
   {
    "id": "YC-10163",
@@ -1055,7 +1055,7 @@
    "city": "서구",
    "district_label": "서구",
    "name": "청춘포털",
-   "address": "대전광역시 서구 사마7길 33 2층(도마동, 도솔마을어울림플랫폼)",
+   "address": "대전광역시 서구 사마7길 33 (도마동) 2층(도마동, 도솔마을어울림플랫폼)",
    "phone": "070-4833-0442",
    "url": "https://seoguyouth.kr/"
   },
@@ -1065,7 +1065,7 @@
    "city": "유성구",
    "district_label": "유성구",
    "name": "유성구 청년지원센터",
-   "address": "대전광역시 유성구 농대로15번길 20, 3~4층(궁동)",
+   "address": "대전광역시 유성구 농대로15번길 20 (궁동) 3~4층(궁동)",
    "phone": "042-611-6018",
    "url": null
   },
@@ -1075,7 +1075,7 @@
    "city": "중구",
    "district_label": "중구",
    "name": "청년모아",
-   "address": "대전광역시 중구 목중로 70번길 15 2층",
+   "address": "대전광역시 중구 목중로70번길 15 (중촌동) 2층",
    "phone": "042-369-7942",
    "url": "http://www.xn--660b31p2yizuh.com/main"
   },
@@ -1115,9 +1115,9 @@
    "city": "동래구",
    "district_label": "동래구",
    "name": "동래구청년어울림센터",
-   "address": "부산광역시동래구금강로 129",
+   "address": "부산광역시 동래구 금강로 129 (온천동) 129",
    "phone": "051-997-5003",
-   "url": null
+   "url": "https://xn--2e0by6evucvyfm6cfzq0shp6bcyxf4k.kr/index.do"
   },
   {
    "id": "YC-10057",
@@ -1275,7 +1275,7 @@
    "city": "중구",
    "district_label": "중구",
    "name": "오름라운지",
-   "address": "부산광역시  중구 광복지하상가 A-66-1~5, A-67,C-73-2, C-74",
+   "address": "부산광역시 중구 중앙대로 지하17 (중앙동6가) A-67,C-73-2, C-74",
    "phone": "051-600-1817",
    "url": "https://blog.naver.com/ylab2021"
   },
@@ -1760,16 +1760,6 @@
    "url": "https://youth.incheon.go.kr/space/namdong/"
   },
   {
-   "id": "YC-10085",
-   "province": "인천",
-   "city": "남동구",
-   "district_label": "남동구",
-   "name": "남동구 청년창업지원센터",
-   "address": "인천광역시 남동구 은봉로 297 별동 2,3층",
-   "phone": "032-710-0501",
-   "url": "http://www.dreamtown.or.kr"
-  },
-  {
    "id": "YC-10087",
    "province": "인천",
    "city": "미추홀구",
@@ -1835,7 +1825,7 @@
    "city": "강진군",
    "district_label": "강진군",
    "name": "강진 청년지원센터",
-   "address": "강진군 강진읍 중앙로 150 2층(어울림센터)",
+   "address": "전남광주통합특별시 강진군 강진읍 중앙로 150 2층(어울림센터)",
    "phone": "061-432-3878",
    "url": "https://blog.naver.com/onbutcp"
   },
@@ -2188,16 +2178,6 @@
    "address": "충남 논산시 대학로 61(미래광장 5층)",
    "phone": "041-730-6060",
    "url": "https://www.nsyouth.or.kr/youthdream/"
-  },
-  {
-   "id": "YC-10180",
-   "province": "충남",
-   "city": "보령시",
-   "district_label": "보령시",
-   "name": "보령청년 커뮤니티센터",
-   "address": "충청남도 보령시 명천로4길 21 3층",
-   "phone": "041-933-8655",
-   "url": "https://cafe.naver.com/bryc8655"
   },
   {
    "id": "YC-10182",
