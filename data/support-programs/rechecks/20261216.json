@@ -3,9 +3,9 @@
  "checked_on": "2026-12-16",
  "method": "자동 대조: 공식 출처 페이지를 열어 사업명·공고 마감일·마감 표시를 비교함. 사람이 읽은 확인이 아님.",
  "counts": {
-  "RENEWED": 41,
+  "RENEWED": 40,
   "NOT_MATCHED": 88,
-  "CLOSED_SIGNAL": 2
+  "CLOSED_SIGNAL": 3
  },
  "results": [
   {
@@ -300,12 +300,12 @@
   {
    "program_id": "FILL-YEONGDO-EXAM-2026",
    "title": "영도 청년 자격증 응시료 지원",
-   "status": "RENEWED",
+   "status": "CLOSED_SIGNAL",
    "pages": [
     {
      "url": "https://www.yeongdo.go.kr/00672/04452/04144.web",
-     "result": "MATCH",
-     "reason": "사업명·마감일 일치, 마감·종료 표시 없음"
+     "result": "CLOSED_SIGNAL",
+     "reason": "사업명 옆에 마감·종료 표시"
     }
    ]
   },
