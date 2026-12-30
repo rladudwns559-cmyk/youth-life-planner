@@ -43,5 +43,6 @@
   {"date":"2026-12-26","checked":121,"renewed":32,"closed_signal":3,"not_matched":86},
   {"date":"2026-12-27","checked":121,"renewed":33,"closed_signal":3,"not_matched":85},
   {"date":"2026-12-28","checked":121,"renewed":10,"closed_signal":1,"not_matched":110},
-  {"date":"2026-12-29","checked":120,"renewed":15,"closed_signal":1,"not_matched":104}
+  {"date":"2026-12-29","checked":120,"renewed":15,"closed_signal":1,"not_matched":104},
+  {"date":"2026-12-30","checked":120,"renewed":14,"closed_signal":1,"not_matched":105}
 ]}
