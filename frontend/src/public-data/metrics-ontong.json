@@ -42,5 +42,6 @@
   {"date":"2026-12-28","policies":2029,"new":0,"removed":0,"centers":234},
   {"date":"2026-12-29","policies":2034,"new":5,"removed":0,"centers":234},
   {"date":"2026-12-30","policies":2084,"new":51,"removed":1,"centers":234},
-  {"date":"2026-12-31","policies":2084,"new":2,"removed":2,"centers":234}
+  {"date":"2026-12-31","policies":2084,"new":2,"removed":2,"centers":234},
+  {"date":"2027-01-01","policies":890,"new":34,"removed":1228,"centers":234}
 ]}
